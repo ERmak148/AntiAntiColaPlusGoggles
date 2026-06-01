@@ -1,0 +1,2 @@
+## Anti-Anti-Cola-Plus-Goggles
+I've had it with these players using "legal cheats" to become invincible gods. If you are tired of overbuffed killers, this is for you. Combining 207? (anticola) + 1344 (goggles) now results in an immediate explosion that deals damage like default HE, removes 207? effect, and leaves the abuser at 1 HP. Balance restored.
