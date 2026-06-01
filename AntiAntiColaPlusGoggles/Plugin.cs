@@ -14,15 +14,20 @@ namespace AntiAntiColaPlusGogglesPlugin
         public override PluginPriority Priority => PluginPriority.Medium;
         public override string Author { get; } = "ermak";
 
+        private EventHandlers _handlers;
+
         public override void OnEnabled()
         {
             Instance = this;
-
+            _handlers = new EventHandlers();
+            _handlers.RegisterEvents();
             base.OnEnabled();
         }
 
         public override void OnDisabled()
         {
+            _handlers.UnregisterEvents();
+            _handlers = null;
             Instance = null;
             base.OnDisabled();
         }
