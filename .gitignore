@@ -1,0 +1,9 @@
+.git
+.idea
+packages
+AntiAntiColaPlusGoggles.sln
+AntiAntiColaPlusGoggles.sln.DotSettings.user
+AntiAntiColaPlusGoggles/bin
+AntiAntiColaPlusGoggles/obj
+AntiAntiColaPlusGoggles/packages.config
+AntiAntiColaPlusGoggles/Properties
